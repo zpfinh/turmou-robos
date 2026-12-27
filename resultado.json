@@ -1,5 +1,5 @@
 {
- "em": "2026-12-27T13:59:32.420Z",
+ "em": "2026-12-27T14:00:09.753Z",
  "chaveExiste": true,
  "chaveTemEspacos": false,
  "erroConta": "401: Invalid OAuth access token - Cannot parse access token",
@@ -7,5 +7,14 @@
   "seg-1.mp4": 200,
   "seg-2.jpg": 200,
   "seg-3.mp4": 200
+ },
+ "formato": {
+  "tipo": "chave do Facebook",
+  "tamanho": "120 ou mais",
+  "espacoNoMeio": false,
+  "aspas": false,
+  "reticenciasOuAsteriscos": false,
+  "temIgual": false,
+  "comecaComBearer": false
  }
 }
