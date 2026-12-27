@@ -1,26 +1,29 @@
 {
- "em": "2026-12-27T14:20:34.691Z",
- "tipo": "Facebook",
- "temIdSalvo": true,
- "validade": "ERRO 400: (#100) You must provide an app access token, or a user access token that is an owner or developer of the app",
- "contasLigadas": [],
- "permissoes": [
-  "ads_management:granted",
-  "ads_read:granted",
-  "instagram_basic:granted",
-  "instagram_manage_comments:granted",
-  "instagram_manage_insights:granted",
-  "instagram_content_publish:granted",
-  "instagram_manage_messages:granted",
-  "instagram_manage_events:granted",
-  "public_profile:granted"
- ],
- "contaPeloIdSalvo": "turmou_escola",
- "limitePublicar": {
-  "quota_usage": 0,
-  "config": {
-   "quota_total": 100,
-   "quota_duration": 86400
+ "em": "2026-12-27T14:21:44.822Z",
+ "testes": [
+  {
+   "id": "2026-12-28-1",
+   "leituras": [
+    200,
+    200
+   ],
+   "fim": "BARRADO: chegou na hora de postar"
+  },
+  {
+   "id": "2026-12-28-2",
+   "leituras": [
+    200,
+    200
+   ],
+   "fim": "BARRADO: chegou na hora de postar"
+  },
+  {
+   "id": "2026-12-28-3",
+   "leituras": [
+    200,
+    200
+   ],
+   "fim": "BARRADO: chegou na hora de postar"
   }
- }
+ ]
 }
