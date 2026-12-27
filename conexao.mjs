@@ -6,3 +6,4 @@ for(const[i,arq]of[['2026-12-28-1','seg-1.mp4'],['2026-12-28-2','seg-2.jpg'],['2
 fs.writeFileSync('resultado.json',JSON.stringify(R,null,1)+'\n');
 // ensaio 2d
 // ensaio 2d v2
+// ensaio com gancho
