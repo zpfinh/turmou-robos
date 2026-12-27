@@ -14,6 +14,7 @@ jobs:
       - run: node conexao.mjs
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID || vars.IG_USER_ID }}
           GH_CHAVE: ${{ github.token }}
       - run: |
           git config user.name "robo-turmou"
