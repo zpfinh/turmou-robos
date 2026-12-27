@@ -1,6 +1,6 @@
 import test from 'node:test';import a from 'node:assert/strict';import fs from 'node:fs';import{escolhe,publica,linkTemporario}from'./postar.mjs';
 const ag=JSON.parse(fs.readFileSync('agenda.json')),ok=ag.map(i=>({...i,aprovado:true})),t=s=>Date.parse(s+'-03:00');
-test('sem aprovação nada sai',()=>a.equal(escolhe(ag,[],t('2026-12-28T12:05:00')),null));
+test('sem aprovação nada sai',()=>a.equal(escolhe(ag.map(i=>({...i,aprovado:false})),[],t('2026-12-28T12:05:00')),null));
 test('antes da hora nada sai',()=>a.equal(escolhe(ok,[],t('2026-12-28T11:59:00')),null));
 test('na hora sai o primeiro e depois não repete',()=>{a.equal(escolhe(ok,[],t('2026-12-28T12:02:00')).id,'2026-12-28-1');a.equal(escolhe(ok,[{id:'2026-12-28-1'}],t('2026-12-28T12:20:00')),null)});
 test('atrasado demais é pulado',()=>a.equal(escolhe(ok,[],t('2026-12-30T12:00:00')),null));
