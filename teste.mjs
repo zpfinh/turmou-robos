@@ -1,0 +1,13 @@
+import test from 'node:test';import a from 'node:assert/strict';import fs from 'node:fs';import{escolhe,publica}from'./postar.mjs';
+const ag=JSON.parse(fs.readFileSync('agenda.json')),ok=ag.map(i=>({...i,aprovado:true})),t=s=>Date.parse(s+'-03:00');
+test('sem aprovação nada sai',()=>a.equal(escolhe(ag,[],t('2026-12-28T12:05:00')),null));
+test('antes da hora nada sai',()=>a.equal(escolhe(ok,[],t('2026-12-28T11:59:00')),null));
+test('na hora sai o primeiro e depois não repete',()=>{a.equal(escolhe(ok,[],t('2026-12-28T12:02:00')).id,'2026-12-28-1');a.equal(escolhe(ok,[{id:'2026-12-28-1'}],t('2026-12-28T12:20:00')),null)});
+test('atrasado demais é pulado',()=>a.equal(escolhe(ok,[],t('2026-12-30T12:00:00')),null));
+const falso=(o={})=>{const log=[];let n=0;return{log,busca:async(u,q)=>{log.push([q.method,u.replace(/.*v27\.0/,''),q.body&&JSON.parse(q.body)]);let j;if(u.includes('/me?'))j={user_id:'9',username:o.nome||'turmou_escola'};else if(u.includes('/media?'))j={data:o.ult||[]};else if(u.includes('status_code'))j={status_code:o.st||(n++?'FINISHED':'IN_PROGRESS')};else if(u.endsWith('media_publish'))j={id:'P'};else j={id:'C'};return{ok:true,status:200,json:async()=>j}}}};
+const op=f=>({token:'x',base:'https://e/m',busca:f.busca,espera:async()=>{}});
+test('reel: cria, espera ficar pronto e publica uma vez',async()=>{const f=falso();a.equal((await publica(ok[0],op(f))).id,'P');const c=f.log.find(l=>l[1]==='/9/media')[2];a.equal(c.media_type,'REELS');a.equal(c.video_url,'https://e/m/seg-1.mp4');a.equal(c.is_ai_generated,true);a.equal(f.log.filter(l=>l[1]==='/9/media_publish').length,1)});
+test('foto usa image_url e descrição',async()=>{const f=falso();await publica(ok[1],op(f));const c=f.log.find(l=>l[1]==='/9/media')[2];a.equal(c.image_url,'https://e/m/seg-2.jpg');a.ok(c.alt_text);a.equal(c.media_type,undefined)});
+test('post que já está no perfil não sai de novo',async()=>{const f=falso({ult:[{id:'V',caption:ok[0].legenda}]});a.deepEqual(await publica(ok[0],op(f)),{id:'V',repetido:true});a.ok(!f.log.some(l=>l[0]==='POST'))});
+test('conta errada ou arquivo recusado não publica',async()=>{for(const o of[{nome:'outra'},{st:'ERROR'}]){const f=falso(o);await a.rejects(publica(ok[0],op(f)));a.ok(!f.log.some(l=>l[1].endsWith('media_publish')))}});
+test('legendas dentro do limite',()=>{for(const i of ag){a.ok(i.legenda.length<=2200);a.ok((i.legenda.match(/#/g)||[]).length<=30)}});
