@@ -10,3 +10,4 @@ if(t.trim())try{const e=await le('/me?fields=user_id,username,account_type'),c=e
 }catch(x){R.erroConta=limpa(x.message)}
 R.arquivos={};for(const i of JSON.parse(fs.readFileSync('agenda.json')))try{const u=await linkTemporario(i.arquivo,{repo:process.env.GITHUB_REPOSITORY,sha:process.env.GITHUB_SHA,chave:process.env.GH_CHAVE});R.arquivos[i.arquivo]=(await fetch(u,{method:'HEAD'})).status}catch(x){R.arquivos[i.arquivo]='falhou'}
 fs.writeFileSync('resultado.json',JSON.stringify(R,null,1)+'\n');
+// teste 1798379955
