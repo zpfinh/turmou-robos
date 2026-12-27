@@ -17,6 +17,7 @@ jobs:
       - run: node postar.mjs
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID || vars.IG_USER_ID }}
           GH_CHAVE: ${{ github.token }}
       - name: Anotar o que já saiu
         run: |
