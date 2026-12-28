@@ -1,5 +1,5 @@
 {
- "em": "2026-12-27T16:00:22.804Z",
+ "em": "2026-12-28T23:11:19.667Z",
  "testes": [
   {
    "id": "2026-12-28-1",
@@ -16,5 +16,9 @@
    "arquivo": "200 application/octet-stream 22090916",
    "fim": "BARRADO: chegou na hora de postar"
   }
- ]
+ ],
+ "chave": {
+  "http": 400,
+  "erro": "(#100) You must provide an app access token, or a user access token that is an owner or developer of the app"
+ }
 }
