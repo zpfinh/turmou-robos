@@ -1,0 +1,29 @@
+name: Postar um avulso
+on:
+  push:
+    branches: [main]
+    paths: ['avulso.json']
+permissions:
+  contents: write
+concurrency:
+  group: postar
+  cancel-in-progress: false
+jobs:
+  postar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: node avulso.mjs
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID || vars.IG_USER_ID }}
+          GH_CHAVE: ${{ github.token }}
+      - name: Anotar o que já saiu
+        run: |
+          git diff --quiet publicados.json && exit 0
+          git config user.name "robo-turmou"
+          git config user.email "robo-turmou@users.noreply.github.com"
+          git commit -m "Registrar publicação" publicados.json
+          git pull --rebase
+          git push
