@@ -92,5 +92,51 @@
    "5": 0.6,
    "6": 0.6
   }
+ },
+ "d1230-1": {
+  "falas": [
+   "Vai virar a noite estudando para a prova? Então escuta isso primeiro.",
+   "É enquanto você dorme que o cérebro ajuda a guardar o que aprendeu.",
+   "Sem dormir, fica mais difícil prestar atenção e lembrar na hora.",
+   "Para quem é adolescente, o indicado é dormir de oito a dez horas.",
+   "Então troca a madrugada por um plano: estuda um pouco a cada dia.",
+   "Na véspera, só revisa os pontos difíceis e deixa o celular longe da cama.",
+   "No Turmou, você cria um grupo e combina a revisão mais cedo com a turma.",
+   "E você, já virou a noite antes de uma prova? Comenta aqui!"
+  ],
+  "fim": 2,
+  "vel": 1.08,
+  "pausas": {
+   "0": 0.6,
+   "1": 0.6,
+   "2": 0.6,
+   "3": 0.6,
+   "4": 0.6,
+   "5": 0.6,
+   "6": 0.6
+  }
+ },
+ "d1230-3": {
+  "falas": [
+   "Você já ficou com uma dúvida e não teve coragem de perguntar?",
+   "Vem aquele “todo mundo entendeu?”, e a sala inteira balança a cabeça.",
+   "Só que muita gente ali pode estar perdida, esperando alguém falar primeiro.",
+   "Tenta assim: anota a dúvida na hora, do jeito que ela vier.",
+   "Depois mostra onde você travou, por exemplo, em qual passo da conta.",
+   "Pergunta no fim da aula, ou para um colega que já entendeu.",
+   "No Turmou, a sua escola tem um espaço de dúvidas para perguntar e responder.",
+   "Agora manda para aquele amigo tímido, e comenta: qual matéria te trava?"
+  ],
+  "fim": 2,
+  "vel": 1.08,
+  "pausas": {
+   "0": 0.6,
+   "1": 0.6,
+   "2": 0.6,
+   "3": 0.6,
+   "4": 0.6,
+   "5": 0.6,
+   "6": 0.6
+  }
  }
 }
