@@ -1,0 +1,40 @@
+name: Estúdio (cria, não posta)
+on:
+  push:
+    branches: ['estudio/**', 'claude/**']
+    paths: ['estudio/pedido.txt']
+permissions:
+  contents: write
+concurrency:
+  group: estudio-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  criar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: estudio/package-lock.json
+      - run: sudo apt-get install -y -q fonts-noto-color-emoji >/dev/null && cd estudio && npm ci --no-audit --no-fund
+      - name: Atender o pedido
+        env:
+          PARTES: 4
+        run: |
+          cd estudio && mkdir -p entrega && rm -f entrega/*
+          { while read -r m id; do
+            [ -z "$m" ] && continue
+            [[ "$m" =~ ^(voz|previa|reel|foto)$ && "$id" =~ ^[a-z0-9-]+$ ]] || { echo "pedido invalido"; exit 1; }
+            s=$SECONDS; bash faz.sh "$m" "$id" < /dev/null && echo "OK $m $id $((SECONDS-s))s" || echo "FALHOU $m $id"
+          done < pedido.txt; } 2>&1 | tee entrega/relatorio.txt
+          cp saida/* entrega/ 2>/dev/null || true
+      - name: Entregar no mesmo ramo
+        if: always()
+        run: |
+          git config user.name "robo-turmou"
+          git config user.email "robo-turmou@users.noreply.github.com"
+          git add estudio/entrega estudio/voz
+          git commit -m "Entrega do estúdio" && git pull --rebase && git push
