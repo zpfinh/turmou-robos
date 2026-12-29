@@ -1,0 +1,3 @@
+const fs=require('fs');require('./amb');const INI=.2,REELS=()=>JSON.parse(fs.readFileSync('reels.json','utf8'));
+function dados(id){const R=REELS()[id],P=R.pausas||{},VEL=R.vel||1.15;let ac=0;const cru=JSON.parse(fs.readFileSync(`voz/${id}-1.json`)),cortes=[];const S=cru.map((s,i)=>{const o=ac,r=s.map(([w,a,b])=>[w,+(a/VEL+INI+o).toFixed(3),+(b/VEL+INI+o).toFixed(3)]);if(P[i]){ac+=P[i];cortes.push([(s.at(-1)[2]+cru[i+1][0][1])/2/VEL,ac])}return r});const T=S.map((s,i)=>i?+(s[0][1]-.22).toFixed(3):0);const falas=R.falas.map(f=>f.replace('cuízes','quizzes'));return{...R,id,cortes,falas,S,T,D:+(S.at(-1).at(-1)[2]+R.fim).toFixed(2)}}
+module.exports={dados,INI,REELS};

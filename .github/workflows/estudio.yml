@@ -1,0 +1,62 @@
+name: Estúdio
+# pedido.txt: "voz ID", "previa ID", "foto NOME", "reel ID" criam arquivos em estudio/entrega (não posta).
+# "agendar" sozinho confere estudio/novos.json e passa os posts para a agenda do ramo main.
+on:
+  push:
+    branches: ['estudio/**', 'claude/**']
+    paths: ['estudio/pedido.txt']
+permissions:
+  contents: write
+concurrency:
+  group: estudio-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  criar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - id: modo
+        run: grep -qx agendar estudio/pedido.txt && echo "m=agendar" >> "$GITHUB_OUTPUT" || echo "m=criar" >> "$GITHUB_OUTPUT"
+      - if: steps.modo.outputs.m == 'criar'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: estudio/package-lock.json
+      - name: Atender o pedido
+        if: steps.modo.outputs.m == 'criar'
+        env:
+          PARTES: 4
+        run: |
+          mkdir -p estudio/entrega
+          sudo apt-get install -y -q fonts-noto-color-emoji >/dev/null
+          cd estudio && npm ci --no-audit --no-fund
+          { while read -r m id || [ -n "$m" ]; do
+            [ -z "$m" ] && continue
+            [[ "$m" =~ ^(voz|previa|reel|foto)$ && "$id" =~ ^[a-z0-9-]+$ ]] || { echo "PEDIDO INVALIDO: $m $id"; continue; }
+            s=$SECONDS; bash faz.sh "$m" "$id" < /dev/null && echo "OK $m $id $((SECONDS-s))s" || echo "FALHOU $m $id"
+          done < pedido.txt; } 2>&1 | tee entrega/relatorio.txt
+          cp saida/* entrega/ 2>/dev/null || true
+      - name: Passar para a agenda
+        if: steps.modo.outputs.m == 'agendar'
+        run: |
+          mkdir -p estudio/entrega
+          git clone -q --depth 1 --branch main "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "$RUNNER_TEMP/main"
+          R="$PWD"; cd "$RUNNER_TEMP/main"
+          {
+            if node confere-agenda.mjs "$R" && node --test teste.mjs > /tmp/testes.txt 2>&1; then
+              cp "$R"/estudio/cenas/*.js estudio/cenas/; cp "$R"/estudio/fotos/*.js estudio/fotos/
+              cp "$R"/estudio/voz/* estudio/voz/; cp "$R"/estudio/reels.json "$R"/estudio/passagens.txt estudio/
+              git config user.name "robo-turmou"; git config user.email "robo-turmou@users.noreply.github.com"
+              git add agenda.json midia estudio && git commit -qm "Agendar posts criados na nuvem" && git pull -q --rebase && git push -q && echo "OK agendar" || echo "FALHOU agendar: envio"
+            else tail -30 /tmp/testes.txt 2>/dev/null; echo "FALHOU agendar: conferencia"; fi
+          } 2>&1 | tee "$R/estudio/entrega/relatorio.txt"
+      - name: Entregar no mesmo ramo
+        if: always()
+        run: |
+          git config user.name "robo-turmou"
+          git config user.email "robo-turmou@users.noreply.github.com"
+          echo "pedido ${{ github.sha }}" >> estudio/entrega/relatorio.txt
+          git add estudio/entrega estudio/voz
+          git commit -qm "Entrega do estúdio" && git pull -q --rebase && git push -q

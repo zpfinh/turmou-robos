@@ -1,0 +1,96 @@
+{
+ "seg-1": {
+  "falas": [
+   "Deu branco na prova? A culpa pode ser do jeito que você estuda.",
+   "Você relê a matéria várias vezes, o texto fica familiar, e parece que já aprendeu.",
+   "Só que reconhecer não é a mesma coisa que lembrar.",
+   "Então faz assim: fecha o caderno e explica a matéria com as suas palavras.",
+   "O que você não conseguir explicar é exatamente o que precisa estudar de novo.",
+   "E repete isso em dias diferentes, em vez de deixar tudo para a véspera.",
+   "Agora manda esse vídeo para aquele amigo que só relê o caderno.",
+   "E qual matéria mais te dá branco? Comenta aqui, e tira suas dúvidas com a turma no Turmou."
+  ],
+  "fim": 2,
+  "vel": 1.1,
+  "pausas": {
+   "0": 0.45,
+   "1": 0.5,
+   "2": 0.55,
+   "3": 0.55,
+   "4": 0.6,
+   "5": 0.55,
+   "6": 0.6
+  }
+ },
+ "seg-3": {
+  "falas": [
+   "Por que a sua escola ainda não tem a própria rede social?",
+   "O recado vai num grupo, a foto do quadro em outro, e a conversa da turma se perde.",
+   "E se tudo isso ficasse num lugar só, feito para a escola? Esse é o Turmou.",
+   "Você entra com o código da sua escola e encontra a sua comunidade.",
+   "Lá dentro, você publica e comenta o que acontece na escola.",
+   "Você conversa com os amigos por mensagem.",
+   "Você cria grupos com quem gosta dos mesmos assuntos.",
+   "E você desafia a turma em cuízes ao vivo.",
+   "E mensagens ofensivas são bloqueadas antes de ir ao ar.",
+   "A sua escola merece uma rede só dela. Será que ela toparia? Comenta aqui!"
+  ],
+  "fim": 1.8,
+  "vel": 1.1,
+  "pausas": {
+   "0": 0.25,
+   "1": 0.2,
+   "2": 0.3,
+   "3": 0.45,
+   "4": 0.35,
+   "5": 0.4,
+   "6": 0.35,
+   "7": 0.55,
+   "8": 0.4
+  }
+ },
+ "ter-1": {
+  "falas": [
+   "Todo trabalho em grupo tem estas quatro pessoas. Qual delas é você?",
+   "Primeira: a que faz tudo sozinha, e ainda coloca o nome de todo mundo.",
+   "Segunda: a que some, e só reaparece no dia da apresentação.",
+   "Terceira: a que responde que já está terminando, e nem abriu o arquivo.",
+   "Quarta: a que só quer escolher a cor da capa.",
+   "Para ninguém sumir, combina tudo num lugar só: no Turmou, você cria um grupo para o trabalho.",
+   "Agora marca a sua turma, e comenta: qual número é você?"
+  ],
+  "fim": 2.2,
+  "vel": 1.08,
+  "pausas": {
+   "0": 0.7,
+   "1": 0.7,
+   "2": 0.7,
+   "3": 0.7,
+   "4": 0.8,
+   "5": 0.7
+  }
+ },
+ "ter-3": {
+  "falas": [
+   "Você sentou para estudar, e quando viu, já estava no celular?",
+   "Acontece com muita gente: chega uma mensagem, e a atenção vai embora.",
+   "Então faz um teste hoje: deixa o celular longe, em outro cômodo.",
+   "Depois, escolhe uma tarefa só, a mais importante.",
+   "Liga um cronômetro de vinte e cinco minutos, e estuda até ele tocar.",
+   "Tocou? Então descansa cinco minutos: levanta e bebe uma água.",
+   "Com companhia fica mais fácil: no Turmou, você cria um grupo e combina com a turma.",
+   "E você, consegue ficar vinte e cinco minutos sem o celular? Comenta aqui!"
+  ],
+  "fim": 2,
+  "vel": 1.08,
+  "pausas": {
+   "0": 0.5,
+   "1": 0.5,
+   "2": 0.6,
+   "3": 0.55,
+   "4": 0.8,
+   "5": 0.6,
+   "6": 0.6
+  }
+ }
+}
