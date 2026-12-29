@@ -1,0 +1,33 @@
+# Guia do estúdio do Turmou (para a tarefa diária na nuvem)
+
+O Turmou é uma rede social escolar. Perfil: @turmou_escola. Site: turmou-escola.lovable.app. Tudo em português do Brasil.
+O dono autorizou criar, aprovar e agendar os posts de cada dia sem perguntar. Os posts saem pelo robô (`postar.mjs`) nos horários da `agenda.json`.
+
+## Todo dia: 3 posts para o DIA SEGUINTE (horário de Brasília)
+- 12h Reel, 17h foto, 19h Reel. Antes de criar, leia `agenda.json` e `publicados.json`: só preencha horário vazio, nunca troque o que já está agendado e nunca repita tema.
+- Se um Reel não ficar bom, agende só o que ficou bom e diga o que faltou. Melhor um horário vazio do que um post ruim.
+
+## Regras de conteúdo
+- Não inventar funções nem números. Funções que existem: entrar com o código da escola, feed (publicar e comentar), mensagens, grupos, dúvidas, Mou (assistente de estudos), quizzes ao vivo, bloqueio de mensagens ofensivas. Não vender o Turmou como plataforma de IA.
+- Fatos escolares só se forem certos. Dado de pesquisa só com fonte conhecida; na dúvida, não usar.
+- Público: estudantes, inclusive menores. Nada de sexo, violência, política, marcas famosas, pessoas reais nem humilhação. Humor leve.
+- Alternar temas: situações da escola com que o aluno se identifica, dicas de estudo, desafios e quizzes, volta às aulas, funções do Turmou (no máximo 1 em cada 4).
+- Legenda: gancho na 1ª linha, corpo curto, uma ligação honesta com o Turmou, chamada para comentar e mandar para um amigo, até 5 hashtags com #turmou.
+
+## Regras de Reel (35 a 45 s)
+- Gancho nos primeiros 5 s, com o título INTEIRO já no primeiro quadro (`titulo(n0, ..., 0, 0)`). Nunca começar com logo ou apresentação.
+- Uma ideia central, 7 ou 8 falas curtas, ritmo calmo (`vel` 1.08, `pausas` de .5 a .8), cada cena com pelo menos 3,5 s.
+- Só 2D. Nada de 3D, partículas de luz, olhos desenhados ou zoom na informação. Destacar em vez de dar zoom. Cores vivas, tela preenchida.
+- Cada passagem entre cenas é uma ideia nova ligada ao assunto. Leia `passagens.txt`, não repita as últimas 14 e anote as novas.
+- Terminar com o logo, @turmou_escola e a caixa de comentário (`comenta`).
+- Voz: a palavra quizzes se escreve "cuízes" na fala. Números por extenso. Evitar frase com menos de 4 palavras e hífen.
+
+## Como fazer um Reel
+1. `reels.json`: novo item `{ "id": { "falas": [...], "fim": 2, "vel": 1.08, "pausas": {"0": .6, ...} } }`. O id é o dia e a posição, por exemplo `d1230-1`.
+2. `cenas/<id>.js`: parta de `cenas/ter-1.js` e `cenas/ter-3.js` (padrão aprovado). `w(i,k)` é o segundo em que começa a palavra k da fala i; `T[i]` é o início da fala i. Fundos: v, r, e (escuros), c (claro). Legenda ocupa y 1590 a 1680: nada importante ali. Título com `tam` que caiba em 952 px sem encostar em outro elemento.
+3. `cenas/<id>.som.js`: efeitos com `popS(t,nota,vol)`, `ding`, `woosh(t,dur,vol)`, `tec(t)`, `impacto(t,vol)`, usando `T` e `w`.
+4. Gerar pelo GitHub, não na sua máquina: escreva os comandos em `pedido.txt` (um por linha: `voz ID`, `previa ID`, `foto NOME`, `reel ID`), faça commit e push no seu ramo. O fluxo "Estúdio" devolve tudo em `estudio/entrega/` no mesmo ramo (faça `git pull`), com `relatorio.txt`.
+5. Peça primeiro `voz` e `previa`. ABRA a imagem `previa-<id>.jpg` e corrija texto cortado, sobreposto, sem contraste ou cena vazia. Repita até ficar limpo. Só então peça `reel` e confira `folha-<id>.jpg`.
+
+## Como fazer a foto (1080x1350)
+Parta de `fotos/livros.js` ou `fotos/noite.js`, salve como `fotos/<nome>.js` com saída `saida/<nome>.jpg` e varie desenho, cores e formato. Abra o resultado antes de agendar.
