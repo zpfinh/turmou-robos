@@ -1,5 +1,7 @@
 import test from 'node:test';import a from 'node:assert/strict';import fs from 'node:fs';import{escolhe,publica,linkTemporario}from'./postar.mjs';
-const ag=JSON.parse(fs.readFileSync('agenda.json')),ok=ag.map(i=>({...i,aprovado:true})),t=s=>Date.parse(s+'-03:00');
+const real=JSON.parse(fs.readFileSync('agenda.json'));
+// datas fixas para os testes não dependerem da agenda do dia
+const ag=[['1','12'],['2','17'],['3','19']].map(([n,h])=>({...real.find(i=>i.id==='2026-12-28-'+n),quando:`2026-12-28T${h}:00:00-03:00`})),ok=ag.map(i=>({...i,aprovado:true})),t=s=>Date.parse(s+'-03:00');
 test('sem aprovação nada sai',()=>a.equal(escolhe(ag.map(i=>({...i,aprovado:false})),[],t('2026-12-28T12:05:00')),null));
 test('antes da hora nada sai',()=>a.equal(escolhe(ok,[],t('2026-12-28T11:59:00')),null));
 test('na hora sai o primeiro e depois não repete',()=>{a.equal(escolhe(ok,[],t('2026-12-28T12:02:00')).id,'2026-12-28-1');a.equal(escolhe(ok,[{id:'2026-12-28-1'}],t('2026-12-28T12:20:00')),null)});
@@ -10,6 +12,6 @@ test('reel: cria, espera ficar pronto e publica uma vez',async()=>{const f=falso
 test('foto usa image_url e descrição',async()=>{const f=falso();await publica(ok[1],op(f));const c=f.log.find(l=>l[1]==='/9/media')[2];a.equal(c.image_url,'https://e/m/seg-2.jpg');a.ok(c.alt_text);a.equal(c.media_type,undefined)});
 test('post que já está no perfil não sai de novo',async()=>{const f=falso({ult:[{id:'V',caption:ok[0].legenda}]});a.deepEqual(await publica(ok[0],op(f)),{id:'V',repetido:true});a.ok(!f.log.some(l=>l[0]==='POST'))});
 test('conta errada ou arquivo recusado não publica',async()=>{for(const o of[{nome:'outra'},{st:'ERROR'}]){const f=falso(o);await a.rejects(publica(ok[0],op(f)));a.ok(!f.log.some(l=>l[1].endsWith('media_publish')))}});
-test('legendas dentro do limite',()=>{for(const i of ag){a.ok(i.legenda.length<=2200);a.ok((i.legenda.match(/#/g)||[]).length<=30)}});
+test('legendas dentro do limite',()=>{for(const i of real){a.ok(fs.existsSync('midia/'+i.arquivo),i.arquivo);a.ok(i.legenda.length<=2200);a.ok((i.legenda.match(/#/g)||[]).length<=30)}});
 test('link temporário vem do GitHub e só vale para arquivo da pasta midia',async()=>{let u;const busca=async x=>{u=x;return{ok:true,status:200,json:async()=>({download_url:'https://raw/x?token=t'})}};a.equal(await linkTemporario('seg-1.mp4',{repo:'z/r',sha:'abc',chave:'k',busca}),'https://raw/x?token=t');a.equal(u,'https://api.github.com/repos/z/r/contents/midia/seg-1.mp4?ref=abc');await a.rejects(linkTemporario('../agenda.json',{repo:'z/r',sha:'abc',chave:'k',busca}))});
 test('se o GitHub negar, para sem mostrar chave nem link',async()=>{await a.rejects(linkTemporario('seg-1.mp4',{repo:'z/r',sha:'abc',chave:'SEGREDO',busca:async()=>({ok:false,status:404,json:async()=>({})})}),e=>!/SEGREDO|http/.test(e.message))});
