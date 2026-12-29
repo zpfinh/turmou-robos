@@ -138,5 +138,51 @@
    "5": 0.6,
    "6": 0.6
   }
+ },
+ "d1231-1": {
+  "falas": [
+   "Sua meta para o ano que vem é estudar mais? Ela tem um problema.",
+   "Estudar mais não diz o que fazer, nem quando, nem quanto.",
+   "Então troca por uma meta pequena, que caiba na sua semana.",
+   "Por exemplo: fazer cinco exercícios de matemática, toda segunda e quarta.",
+   "Depois escolhe o horário, e coloca um lembrete no celular.",
+   "Falhou um dia? Tudo bem, volta no próximo, sem desistir de tudo.",
+   "No Turmou, você cria um grupo, e a turma se anima a seguir junto.",
+   "E qual vai ser a sua meta? Comenta aqui, e marca um amigo!"
+  ],
+  "fim": 2,
+  "vel": 1.08,
+  "pausas": {
+   "0": 0.6,
+   "1": 0.6,
+   "2": 0.6,
+   "3": 0.6,
+   "4": 0.6,
+   "5": 0.6,
+   "6": 0.6
+  }
+ },
+ "d1231-3": {
+  "falas": [
+   "Por que dezembro é o mês doze, se o nome dele vem de dez?",
+   "A resposta está num calendário da Roma antiga, que começava em março.",
+   "Contando a partir de março, setembro era o mês de número sete.",
+   "Outubro era o oitavo, novembro era o nono, e dezembro era o décimo.",
+   "Depois, janeiro e fevereiro entraram na conta do ano.",
+   "E quando o ano passou a começar em janeiro, os nomes ficaram como estavam.",
+   "Quer testar a sua turma? No Turmou, dá para desafiar todo mundo em cuízes ao vivo.",
+   "E você, já sabia disso? Comenta aqui antes da virada!"
+  ],
+  "fim": 2,
+  "vel": 1.08,
+  "pausas": {
+   "0": 0.6,
+   "1": 0.6,
+   "2": 0.6,
+   "3": 0.6,
+   "4": 0.6,
+   "5": 0.6,
+   "6": 0.6
+  }
  }
 }
