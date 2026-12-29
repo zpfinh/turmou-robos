@@ -1,0 +1,12 @@
+ter-1 1 ok 0.05-4.84 | 5.22-10.22 | 10.60-15.26 | 15.63-20.54 | 20.91-23.94 | 24.32-30.55 | 30.93-35.04
+OK voz ter-1 2s
+-rw-r--r-- 1 runner runner 229288 Dec 29 00:49 saida/livros.jpg
+OK foto livros 2s
+OK previa ter-1 20s
+som ter-1 39.14
+ter-1 0 ok 294
+ter-1 3 ok 293
+ter-1 1 ok 293
+ter-1 2 ok 294
+-rw-r--r-- 1 runner runner 12380463 Dec 29 00:52 saida/ter-1.mp4
+OK reel ter-1 170s
