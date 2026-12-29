@@ -1,6 +1,6 @@
 // Publica no Instagram o próximo item aprovado da agenda. O acesso fica no segredo IG_TOKEN do GitHub.
 import fs from 'node:fs';
-const API='https://graph.facebook.com/v27.0',ATRASO_MAX=6*3600e3;
+const API='https://graph.facebook.com/v27.0',ATRASO_MAX=3600e3;
 export function escolhe(agenda,feitos,agora){return agenda.filter(i=>i.aprovado===true&&!feitos.some(f=>f.id===i.id)).filter(i=>{const d=agora-Date.parse(i.quando);return d>=0&&d<=ATRASO_MAX}).sort((a,b)=>Date.parse(a.quando)-Date.parse(b.quando))[0]||null}
 // repositório privado: pede ao GitHub um link temporário só deste arquivo (nunca escrever o link no registro)
 export async function linkTemporario(arquivo,{repo,sha,chave,busca=fetch}){if(!/^[\w.-]+$/.test(arquivo))throw Error('Nome de arquivo inválido.');const r=await busca(`https://api.github.com/repos/${repo}/contents/midia/${arquivo}?ref=${sha}`,{headers:{Authorization:`Bearer ${chave}`,Accept:'application/vnd.github.object+json'}});const j=await r.json().catch(()=>({}));if(!r.ok||!j.download_url)throw Error(`O GitHub não liberou o arquivo (${r.status}).`);return j.download_url}

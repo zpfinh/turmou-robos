@@ -5,6 +5,7 @@ const ag=[['1','12'],['2','17'],['3','19']].map(([n,h])=>({...real.find(i=>i.id=
 test('sem aprovação nada sai',()=>a.equal(escolhe(ag.map(i=>({...i,aprovado:false})),[],t('2026-12-28T12:05:00')),null));
 test('antes da hora nada sai',()=>a.equal(escolhe(ok,[],t('2026-12-28T11:59:00')),null));
 test('na hora sai o primeiro e depois não repete',()=>{a.equal(escolhe(ok,[],t('2026-12-28T12:02:00')).id,'2026-12-28-1');a.equal(escolhe(ok,[{id:'2026-12-28-1'}],t('2026-12-28T12:20:00')),null)});
+test('passou de uma hora, não sai mais',()=>{a.equal(escolhe(ok,[],t('2026-12-28T12:50:00')).id,'2026-12-28-1');a.equal(escolhe(ok,[],t('2026-12-28T13:05:00')),null)});
 test('atrasado demais é pulado',()=>a.equal(escolhe(ok,[],t('2026-12-30T12:00:00')),null));
 const falso=(o={})=>{const log=[];let n=0;return{log,busca:async(u,q)=>{log.push([q.method,u.replace(/.*v27\.0/,''),q.body&&JSON.parse(q.body)]);let j;if(u.includes('?fields=username'))j={username:o.nome||'turmou_escola'};else if(u.includes('/media?'))j={data:o.ult||[]};else if(u.includes('status_code'))j={status_code:o.st||(n++?'FINISHED':'IN_PROGRESS')};else if(u.endsWith('media_publish'))j={id:'P'};else j={id:'C'};return{ok:true,status:200,json:async()=>j}}}};
 const op=f=>({token:'x',igId:'9',link:async a=>'https://e/m/'+a,busca:f.busca,espera:async()=>{}});
