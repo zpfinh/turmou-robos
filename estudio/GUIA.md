@@ -41,3 +41,6 @@ Parta de `fotos/livros.js` ou `fotos/noite.js`, salve como `fotos/<nome>.js` com
 
 O relatório termina com `pedido <commit>`: é assim que você sabe que a resposta é do seu último pedido. Voz e prévia levam 1 a 2 minutos; cada Reel, 3 a 4 minutos.
 Nunca edite `agenda.json`, `publicados.json`, `midia/`, `postar.mjs` ou `.github/` diretamente.
+
+## Limpeza
+Não apague ramos: a nuvem não tem essa permissão (erro 403). O GitHub apaga sozinho os ramos claude/posts-* antigos no próximo agendamento. Se a instrução pedir para apagar o ramo, pule esse passo e não avise como problema.

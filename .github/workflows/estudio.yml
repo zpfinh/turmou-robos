@@ -52,6 +52,14 @@ jobs:
               git add agenda.json midia estudio && git commit -qm "Agendar posts criados na nuvem" && git pull -q --rebase && git push -q && echo "OK agendar" || echo "FALHOU agendar: envio"
             else tail -30 /tmp/testes.txt 2>/dev/null; echo "FALHOU agendar: conferencia"; fi
           } 2>&1 | tee "$R/estudio/entrega/relatorio.txt"
+      - name: Limpar ramos de dias anteriores
+        if: steps.modo.outputs.m == 'agendar'
+        continue-on-error: true
+        run: |
+          grep -q '^OK agendar' estudio/entrega/relatorio.txt || exit 0
+          git ls-remote --heads origin 'refs/heads/claude/posts-*' | sed 's#.*refs/heads/##' | while read -r r; do
+            [ "$r" = "$GITHUB_REF_NAME" ] || git push origin --delete "$r"
+          done
       - name: Entregar no mesmo ramo
         if: always()
         run: |
