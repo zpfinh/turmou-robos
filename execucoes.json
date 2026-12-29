@@ -1,0 +1,28 @@
+{
+ "http": 200,
+ "em": "2026-12-29T00:27:31.641Z",
+ "total": 21,
+ "lista": [
+  "2026-12-29T00:27:19Z | push | Listar execuções (não posta) | teste-conexao | in_progress | ",
+  "2026-12-29T00:23:54Z | workflow_dispatch | Postar no Instagram | main | completed | success",
+  "2026-12-29T00:03:21Z | schedule | Postar no Instagram | main | completed | success",
+  "2026-12-28T23:16:17Z | push | Postar um avulso | main | completed | success",
+  "2026-12-28T23:11:07Z | push | Testar conexão (não posta) | teste-conexao | completed | success",
+  "2026-12-27T23:28:14Z | schedule | Postar no Instagram | main | completed | success",
+  "2026-12-27T19:24:42Z | schedule | Postar no Instagram | main | completed | success",
+  "2026-12-27T16:00:12Z | push | Testar conexão (não posta) | teste-conexao | completed | success",
+  "2026-12-27T15:38:14Z | push | Postar no Instagram | main | completed | success",
+  "2026-12-27T15:32:48Z | push | Testar conexão (não posta) | teste-conexao | completed | success",
+  "2026-12-27T15:21:48Z | push | Testar conexão (não posta) | teste-conexao | completed | success",
+  "2026-12-27T15:10:23Z | push | Testar conexão (não posta) | teste-conexao | completed | success",
+  "2026-12-27T14:48:29Z | push | Testar conexão (não posta) | teste-conexao | completed | success",
+  "2026-12-27T14:46:21Z | push | Postar no Instagram | main | completed | success",
+  "2026-12-27T14:29:07Z | push | Testar conexão (não posta) | teste-conexao | completed | success",
+  "2026-12-27T14:21:33Z | push | Testar conexão (não posta) | teste-conexao | completed | success",
+  "2026-12-27T14:20:23Z | push | Testar conexão (não posta) | teste-conexao | completed | success",
+  "2026-12-27T13:59:58Z | push | Testar conexão (não posta) | teste-conexao | completed | success",
+  "2026-12-27T13:59:20Z | push | Testar conexão (não posta) | teste-conexao | completed | success",
+  "2026-12-27T13:56:07Z | push | Testar conexão (não posta) | teste-conexao | completed | success",
+  "2026-12-27T01:19:03Z | workflow_dispatch | Postar no Instagram | main | completed | success"
+ ]
+}
