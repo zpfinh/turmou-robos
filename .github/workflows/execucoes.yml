@@ -1,0 +1,23 @@
+name: Listar execuções (não posta)
+on:
+  push:
+    branches: [teste-conexao]
+    paths: ['execucoes.mjs']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  listar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: node execucoes.mjs
+        env:
+          GH_CHAVE: ${{ github.token }}
+      - run: |
+          git config user.name "robo-turmou"
+          git config user.email "robo-turmou@users.noreply.github.com"
+          git add execucoes.json
+          git commit -m "Lista de execuções"
+          git push
