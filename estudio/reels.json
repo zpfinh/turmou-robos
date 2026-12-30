@@ -184,5 +184,51 @@
    "5": 0.6,
    "6": 0.6
   }
+ },
+ "d0101-1": {
+  "falas": [
+   "Dá para curtir as férias sem enferrujar? Tenta este desafio.",
+   "São só dez minutos por dia, e não precisa abrir apostila.",
+   "Primeiro: lê uma coisa que você escolheu, e quadrinho também vale.",
+   "Segundo: ensina para alguém uma coisa que você sabe fazer.",
+   "Terceiro: pesquisa uma curiosidade que sempre ficou na sua cabeça.",
+   "Cada dia pode ser uma ideia diferente, do jeito que der vontade.",
+   "No Turmou, você cria um grupo e faz o desafio com a turma.",
+   "E você, por qual vai começar? Comenta aqui, e chama um amigo!"
+  ],
+  "fim": 2,
+  "vel": 1.08,
+  "pausas": {
+   "0": 0.6,
+   "1": 0.6,
+   "2": 0.6,
+   "3": 0.6,
+   "4": 0.6,
+   "5": 0.6,
+   "6": 0.6
+  }
+ },
+ "d0101-3": {
+  "falas": [
+   "Você escreve certo? Essas três pegadinhas derrubam muita gente.",
+   "Primeira: olha a frase na tela. Esse mas leva a letra i, ou não?",
+   "Aqui não leva: quando quer dizer porém, o certo é escrever sem o i.",
+   "Segunda: moro aqui há dois anos. Esse há leva agá, ou não?",
+   "Leva sim: para falar de tempo que já passou, usamos o verbo haver.",
+   "Terceira: não sei por que ela saiu. É junto ou separado?",
+   "É separado: dá para trocar por “por qual motivo”, e a frase continua certa.",
+   "Quantas você acertou? Comenta aqui, e desafia a turma no Turmou."
+  ],
+  "fim": 1.8,
+  "vel": 1.12,
+  "pausas": {
+   "0": 0.5,
+   "1": 1,
+   "2": 0.5,
+   "3": 1,
+   "4": 0.5,
+   "5": 1,
+   "6": 0.5
+  }
  }
 }
