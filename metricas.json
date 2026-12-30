@@ -1,0 +1,448 @@
+{
+ "em": "2026-12-30T14:17:34.650Z",
+ "conta": {
+  "id": "17841448062432212",
+  "followers_count": 19,
+  "follows_count": 7,
+  "media_count": 19,
+  "username": "turmou_escola"
+ },
+ "posts": [
+  {
+   "id": "17984309892143297",
+   "em": "2026-12-29T22:01:25+0000",
+   "tipo": "REELS",
+   "titulo": "Sentou para estudar e, quando viu, já estava no celular? 📱",
+   "likes": 0,
+   "coment": 0,
+   "ins": {
+    "views": 6,
+    "reach": 5,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 9278,
+    "ig_reels_video_view_total_time": 55672
+   }
+  },
+  {
+   "id": "17880350394594558",
+   "em": "2026-12-29T20:00:53+0000",
+   "tipo": "FEED",
+   "titulo": "Adivinhe o livro pelos emojis! 📚",
+   "likes": 0,
+   "coment": 0,
+   "ins": {
+    "views": 2,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "profile_visits": 0,
+    "follows": 0
+   }
+  },
+  {
+   "id": "17964045747296989",
+   "em": "2026-12-29T15:01:57+0000",
+   "tipo": "REELS",
+   "titulo": "Todo trabalho em grupo tem estas 4 pessoas 😂",
+   "likes": 0,
+   "coment": 0,
+   "ins": {
+    "views": 5,
+    "reach": 5,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 17110,
+    "ig_reels_video_view_total_time": 119775
+   }
+  },
+  {
+   "id": "18191918338424528",
+   "em": "2026-12-29T00:40:15+0000",
+   "tipo": "REELS",
+   "titulo": "Você relê a matéria várias vezes e na prova dá branco? 😵",
+   "likes": 3,
+   "coment": 0,
+   "ins": {
+    "views": 67,
+    "reach": 50,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 4441,
+    "ig_reels_video_view_total_time": 266505
+   }
+  },
+  {
+   "id": "18351363754260201",
+   "em": "2026-12-29T00:24:48+0000",
+   "tipo": "REELS",
+   "titulo": "E se a sua escola tivesse uma rede social feita para ela? 💜",
+   "likes": 1,
+   "coment": 0,
+   "ins": {
+    "views": 45,
+    "reach": 40,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 6470,
+    "ig_reels_video_view_total_time": 304114
+   }
+  },
+  {
+   "id": "18369016279219074",
+   "em": "2026-12-29T00:03:43+0000",
+   "tipo": "FEED",
+   "titulo": "Checklist de volta às aulas ✅",
+   "likes": 0,
+   "coment": 0,
+   "ins": {
+    "views": 1,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "profile_visits": 0,
+    "follows": 0
+   }
+  },
+  {
+   "id": "18084409025737657",
+   "em": "2026-12-28T23:25:17+0000",
+   "tipo": "FEED",
+   "titulo": "Na sala, qual desses é você? 😂",
+   "likes": 0,
+   "coment": 0,
+   "ins": {
+    "views": 4,
+    "reach": 2,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "profile_visits": 0,
+    "follows": 0
+   }
+  },
+  {
+   "id": "17985474962980950",
+   "em": "2026-12-27T14:47:58+0000",
+   "tipo": "REELS",
+   "titulo": "Você acerta estas 3 perguntas da escola? 🧠",
+   "likes": 2,
+   "coment": 0,
+   "ins": {
+    "views": 124,
+    "reach": 97,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 5617,
+    "ig_reels_video_view_total_time": 646013
+   }
+  },
+  {
+   "id": "18113455307220174",
+   "em": "2026-11-12T15:01:25+0000",
+   "tipo": "FEED",
+   "titulo": "🧠✨ Quer memorizar melhor o que estuda?",
+   "likes": 2,
+   "coment": 0,
+   "ins": {
+    "views": 21,
+    "reach": 10,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2,
+    "profile_visits": 0,
+    "follows": 0
+   }
+  },
+  {
+   "id": "18351143149253501",
+   "em": "2026-11-05T16:05:16+0000",
+   "tipo": "FEED",
+   "titulo": "📚 Uma rotina organizada pode transformar seus resultados!",
+   "likes": 2,
+   "coment": 0,
+   "ins": {
+    "views": 33,
+    "reach": 23,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 4,
+    "profile_visits": 1,
+    "follows": 0
+   }
+  },
+  {
+   "id": "18064565297632535",
+   "em": "2026-11-04T23:22:39+0000",
+   "tipo": "FEED",
+   "titulo": "💡 Toda grande transformação começa com uma ideia!",
+   "likes": 2,
+   "coment": 0,
+   "ins": {
+    "views": 35,
+    "reach": 14,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2,
+    "profile_visits": 1,
+    "follows": 0
+   }
+  },
+  {
+   "id": "18153792085536758",
+   "em": "2026-11-04T23:06:48+0000",
+   "tipo": "FEED",
+   "titulo": "💜 Aprender fica ainda melhor quando estamos conectados!",
+   "likes": 1,
+   "coment": 0,
+   "ins": {
+    "views": 19,
+    "reach": 25,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "profile_visits": 0,
+    "follows": 0
+   }
+  },
+  {
+   "id": "18133900075762518",
+   "em": "2026-11-04T22:40:06+0000",
+   "tipo": "FEED",
+   "titulo": "📚 Estudar melhor começa com organização! 💜",
+   "likes": 2,
+   "coment": 0,
+   "ins": {
+    "views": 26,
+    "reach": 16,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 3,
+    "profile_visits": 0,
+    "follows": 0
+   }
+  },
+  {
+   "id": "17999817900044939",
+   "em": "2026-11-01T00:43:50+0000",
+   "tipo": "FEED",
+   "titulo": "🚀💜 Faça parte dessa transformação!",
+   "likes": 4,
+   "coment": 0,
+   "ins": {
+    "views": 36,
+    "reach": 20,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 5,
+    "profile_visits": 0,
+    "follows": 0
+   }
+  },
+  {
+   "id": "18636819910030669",
+   "em": "2026-11-01T00:38:48+0000",
+   "tipo": "FEED",
+   "titulo": "💜🚀 E aí, o que acharam? 👀",
+   "likes": 4,
+   "coment": 0,
+   "ins": {
+    "views": 38,
+    "reach": 17,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 5,
+    "profile_visits": 1,
+    "follows": 0
+   }
+  },
+  {
+   "id": "17914809372517968",
+   "em": "2026-11-01T00:28:06+0000",
+   "tipo": "FEED",
+   "titulo": "💜🤝 Juntos por uma escola mais conectada!",
+   "likes": 4,
+   "coment": 0,
+   "ins": {
+    "views": 46,
+    "reach": 24,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 5,
+    "profile_visits": 1,
+    "follows": 0
+   }
+  },
+  {
+   "id": "18145097191681346",
+   "em": "2026-11-01T00:18:54+0000",
+   "tipo": "FEED",
+   "titulo": "📚💜 Aprender nunca foi tão divertido!",
+   "likes": 4,
+   "coment": 0,
+   "ins": {
+    "views": 35,
+    "reach": 18,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 5,
+    "profile_visits": 0,
+    "follows": 0
+   }
+  },
+  {
+   "id": "18105998987346270",
+   "em": "2026-11-01T00:11:04+0000",
+   "tipo": "FEED",
+   "titulo": "💜🚀 O que você encontra no Turmou?",
+   "likes": 5,
+   "coment": 0,
+   "ins": {
+    "views": 27,
+    "reach": 17,
+    "likes": 5,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 6,
+    "profile_visits": 0,
+    "follows": 0
+   }
+  },
+  {
+   "id": "17887030929505055",
+   "em": "2026-11-01T00:05:31+0000",
+   "tipo": "FEED",
+   "titulo": "🚀💜 Conheça o Turmou!",
+   "likes": 4,
+   "coment": 0,
+   "ins": {
+    "views": 25,
+    "reach": 19,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 5,
+    "profile_visits": 0,
+    "follows": 0
+   }
+  }
+ ],
+ "dia": [
+  {
+   "id": "17841448062432212/insights/reach/day",
+   "name": "reach",
+   "period": "day",
+   "title": "Contas alcançadas",
+   "description": "O número de contas únicas que viram seu conteúdo pelo menos uma vez, inclusive anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. O alcance é diferente das impressões, que podem incluir várias visualizações do seu conteúdo pelas mesmas contas. Essa métrica é estimada e está em desenvolvimento.",
+   "total_value": {
+    "value": 32
+   }
+  },
+  {
+   "id": "17841448062432212/insights/views/day",
+   "name": "views",
+   "period": "day",
+   "title": "Visualizações",
+   "description": "O número de vezes que seu conteúdo foi reproduzido ou exibido. O conteúdo inclui reels, posts e stories.",
+   "total_value": {
+    "value": 43
+   }
+  },
+  {
+   "id": "17841448062432212/insights/profile_views/day",
+   "name": "profile_views",
+   "period": "day",
+   "title": "Visitas ao perfil",
+   "description": "O número de vezes que o seu perfil foi acessado.",
+   "total_value": {
+    "value": 0
+   }
+  },
+  {
+   "id": "17841448062432212/insights/accounts_engaged/day",
+   "name": "accounts_engaged",
+   "period": "day",
+   "title": "Contas com engajamento",
+   "description": "O número de contas que interagiram com seu conteúdo, inclusive em anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. As interações podem ser ações como curtir, salvar, comentar, compartilhar ou responder. Essas métricas são estimadas e estão em desenvolvimento.",
+   "total_value": {
+    "value": 2
+   }
+  }
+ ],
+ "seg": [
+  {
+   "id": "17841448062432212/insights/reach/day",
+   "name": "reach",
+   "period": "day",
+   "title": "Contas alcançadas",
+   "description": "O número de contas únicas que viram seu conteúdo pelo menos uma vez, inclusive anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. O alcance é diferente das impressões, que podem incluir várias visualizações do seu conteúdo pelas mesmas contas. Essa métrica é estimada e está em desenvolvimento.",
+   "total_value": {
+    "value": 32,
+    "breakdowns": [
+     {
+      "dimension_keys": [
+       "follow_type"
+      ],
+      "results": [
+       {
+        "dimension_values": [
+         "FOLLOWER"
+        ],
+        "value": 3
+       },
+       {
+        "dimension_values": [
+         "NON_FOLLOWER"
+        ],
+        "value": 29
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
