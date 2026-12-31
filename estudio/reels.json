@@ -230,5 +230,51 @@
    "5": 1,
    "6": 0.5
   }
+ },
+ "d0102-1": {
+  "falas": [
+   "Vai entrar numa turma onde não conhece ninguém? Guarda estas ideias.",
+   "Outras pessoas ali também podem estar com vergonha de puxar assunto.",
+   "Primeira: começa com uma pergunta fácil, tipo qual é a próxima aula.",
+   "Segunda: repete o nome da pessoa, assim fica mais fácil lembrar.",
+   "Terceira: aceita um convite, mesmo que seja só para sentar junto.",
+   "Não deu certo de primeira? Tudo bem, amizade leva um tempo.",
+   "No Turmou, você entra com o código da sua escola e encontra a comunidade.",
+   "E você, já foi o aluno novo? Comenta aqui como foi!"
+  ],
+  "fim": 2,
+  "vel": 1.08,
+  "pausas": {
+   "0": 0.6,
+   "1": 0.6,
+   "2": 0.6,
+   "3": 0.6,
+   "4": 0.6,
+   "5": 0.6,
+   "6": 0.6
+  }
+ },
+ "d0102-3": {
+  "falas": [
+   "Você consegue multiplicar por onze de cabeça? Então olha esse truque.",
+   "Pega vinte e três: separa o dois do três, e deixa um espaço no meio.",
+   "Agora soma dois mais três, que dá cinco, e coloca no meio.",
+   "Pronto: vinte e três vezes onze é duzentos e cinquenta e três.",
+   "Sua vez: quanto é quarenta e cinco vezes onze?",
+   "Deu quatrocentos e noventa e cinco, porque quatro mais cinco é nove.",
+   "Atenção: em cinquenta e sete, a soma dá doze. Fica o dois, e o um vai para o cinco.",
+   "Então comenta quanto é oitenta e quatro vezes onze, e desafia um amigo."
+  ],
+  "fim": 2,
+  "vel": 1.08,
+  "pausas": {
+   "0": 0.6,
+   "1": 0.6,
+   "2": 0.6,
+   "3": 0.6,
+   "4": 1.6,
+   "5": 0.6,
+   "6": 0.6
+  }
  }
 }
