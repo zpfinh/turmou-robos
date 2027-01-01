@@ -322,5 +322,22 @@
    "5": 1.7,
    "6": 0.6
   }
+ },
+ "ano2027": {
+  "falas": [
+   "Feliz ano novo! E o mundo inteiro já está em dois mil e vinte e sete.",
+   "Sabia que a virada não acontece na mesma hora em todo lugar?",
+   "Parte do Kiribati, no Pacífico, virou o ano às sete da manhã de ontem.",
+   "Do primeiro ao último lugar do planeta, são vinte e seis horas de virada.",
+   "Um ótimo ano, da equipe do Turmou! Manda para quem vai estar com você."
+  ],
+  "fim": 2,
+  "vel": 1.08,
+  "pausas": {
+   "0": 0.5,
+   "1": 0.5,
+   "2": 0.5,
+   "3": 0.5
+  }
  }
 }
