@@ -276,5 +276,51 @@
    "5": 0.6,
    "6": 0.6
   }
+ },
+ "d0103-1": {
+  "falas": [
+   "Vai apresentar um trabalho e já bateu um frio na barriga?",
+   "Dá para chegar com mais segurança. Testa estes três passos.",
+   "Primeiro: treina em voz alta, do começo ao fim, e não só de cabeça.",
+   "Segundo: sabe bem a primeira frase, para começar sem travar.",
+   "Terceiro: anota poucas palavras num papel, em vez do texto inteiro.",
+   "Deu branco na hora? Respira, olha a sua anotação e continua.",
+   "No Turmou, você cria um grupo e combina um ensaio com a turma.",
+   "E você, prefere apresentar primeiro ou por último? Comenta aqui!"
+  ],
+  "fim": 2,
+  "vel": 1.08,
+  "pausas": {
+   "0": 0.6,
+   "1": 0.6,
+   "2": 0.6,
+   "3": 0.6,
+   "4": 0.6,
+   "5": 0.6,
+   "6": 0.6
+  }
+ },
+ "d0103-3": {
+  "falas": [
+   "A cidade mais famosa de um país é sempre a capital? Nem sempre.",
+   "Testa aí: a capital do Canadá é Toronto ou Ottawa?",
+   "É Ottawa! Toronto é a maior cidade, mas não é a capital.",
+   "Agora a Turquia: a capital é Istambul ou Ancara?",
+   "É Ancara. Istambul é enorme, mas a capital fica em outra cidade.",
+   "Última: no Marrocos, a capital é Casablanca ou Rabat?",
+   "É Rabat! Casablanca é a maior cidade do país.",
+   "Quantas você acertou? Comenta aqui e desafia um amigo."
+  ],
+  "fim": 2,
+  "vel": 1.08,
+  "pausas": {
+   "0": 0.6,
+   "1": 1.7,
+   "2": 0.6,
+   "3": 1.7,
+   "4": 0.6,
+   "5": 1.7,
+   "6": 0.6
+  }
  }
 }
