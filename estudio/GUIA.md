@@ -7,6 +7,16 @@ O dono autorizou criar, aprovar e agendar os posts de cada dia sem perguntar. Os
 - 12h Reel, 17h foto, 19h Reel. Antes de criar, leia `agenda.json` e `publicados.json`: só preencha horário vazio, nunca troque o que já está agendado e nunca repita tema.
 - Se um Reel não ficar bom, agende só o que ficou bom e diga o que faltou. Melhor um horário vazio do que um post ruim.
 
+## Feriados nacionais (pedido fixo do dono)
+Se o dia dos posts for feriado nacional, o Reel das 12h é SOBRE O FERIADO. Os outros dois posts seguem normais, com outro tema.
+- O vídeo tem três partes: o que o feriado comemora ou lembra, uma curiosidade verdadeira sobre ele e uma ligação natural com o Turmou (função real, por exemplo um grupo da turma, um quiz ao vivo sobre o tema ou uma dúvida no feed). Isto não conta no limite de 1 em cada 4.
+- Curiosidade só se for fato histórico bem conhecido e certo. Confirme em duas fontes confiáveis quando puder pesquisar; na dúvida, escolha outra. Nunca apresentar lenda como fato.
+- Duração de 30 a 40 s. Valem todas as outras regras de Reel. Modelo de feriado: `cenas/ano2027.js` (não repetir as passagens nem a curiosidade dele).
+- Tom: 7/9, 12/10, 25/12 e 1/1 podem ser festivos. 21/4, 1/5, 15/11 e 20/11 são informativos, sem partido nem opinião política. Sexta-feira Santa e 2/11 são calmos e respeitosos, sem confete, piada ou desafio. Respeitar todas as religiões e quem não tem religião.
+- Datas de 2027: 26/3 Sexta-feira Santa (Paixão de Cristo), 21/4 Tiradentes, 1/5 Dia do Trabalhador, 7/9 Independência, 12/10 Nossa Senhora Aparecida (também Dia das Crianças), 2/11 Finados, 15/11 Proclamação da República, 20/11 Zumbi e Consciência Negra, 25/12 Natal. Em 2028: 1/1 e as mesmas datas fixas; a Sexta-feira Santa é 14/4.
+- Carnaval e Corpus Christi não são feriados nacionais (ponto facultativo): não entram nesta regra.
+- Se o horário das 12h desse dia já estiver ocupado, use outro horário de Reel livre (19h). Se não houver, avise no relatório final.
+
 ## Regras de conteúdo
 - Não inventar funções nem números. Funções que existem: entrar com o código da escola, feed (publicar e comentar), mensagens, grupos, dúvidas, Mou (assistente de estudos), quizzes ao vivo, bloqueio de mensagens ofensivas. Não vender o Turmou como plataforma de IA.
 - Fatos escolares só se forem certos. Dado de pesquisa só com fonte conhecida; na dúvida, não usar.
