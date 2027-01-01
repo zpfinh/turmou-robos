@@ -14,6 +14,16 @@ Se o dia dos posts for feriado nacional, o Reel das 12h é SOBRE O FERIADO. Os o
 - Duração de 30 a 40 s. Valem todas as outras regras de Reel. Modelo de feriado: `cenas/ano2027.js` (não repetir as passagens nem a curiosidade dele).
 - Tom: 7/9, 12/10, 25/12 e 1/1 podem ser festivos. 21/4, 1/5, 15/11 e 20/11 são informativos, sem partido nem opinião política. Sexta-feira Santa e 2/11 são calmos e respeitosos, sem confete, piada ou desafio. Respeitar todas as religiões e quem não tem religião.
 - Datas de 2027: 26/3 Sexta-feira Santa (Paixão de Cristo), 21/4 Tiradentes, 1/5 Dia do Trabalhador, 7/9 Independência, 12/10 Nossa Senhora Aparecida (também Dia das Crianças), 2/11 Finados, 15/11 Proclamação da República, 20/11 Zumbi e Consciência Negra, 25/12 Natal. Em 2028: 1/1 e as mesmas datas fixas; a Sexta-feira Santa é 14/4.
+- Curiosidades já conferidas (use estas; só troque se a do dia já tiver saído):
+  - Sexta-feira Santa: a data muda todo ano porque a Páscoa cai no domingo depois da primeira lua cheia do outono no Brasil (primavera no hemisfério norte), pelo calendário da Igreja.
+  - 21/4: não existe retrato de Tiradentes feito em vida; o rosto com barba e cabelo longo foi imaginado por artistas depois.
+  - 1/5: a data lembra a greve de Chicago, em 1886; no Brasil, a CLT foi assinada em 1º de maio de 1943.
+  - 7/9: o quadro famoso do Grito do Ipiranga, de Pedro Américo, ficou pronto em 1888, 66 anos depois, e foi pintado em Florença, na Itália.
+  - 12/10: a imagem de Nossa Senhora Aparecida foi encontrada por pescadores no rio Paraíba do Sul, em 1717.
+  - 2/11: no México, a data é celebrada com altares, flores e comidas; a tradição é patrimônio cultural reconhecido pela UNESCO.
+  - 15/11: a primeira bandeira da República durou só 4 dias; a atual é de 19 de novembro de 1889.
+  - 20/11: lembra a morte de Zumbi dos Palmares, em 1695; virou feriado nacional por lei de 2023 e valeu pela primeira vez em 2024.
+  - 25/12: a canção Noite Feliz foi cantada pela primeira vez em 1818, em uma vila da Áustria.
 - Carnaval e Corpus Christi não são feriados nacionais (ponto facultativo): não entram nesta regra.
 - Se o horário das 12h desse dia já estiver ocupado, use outro horário de Reel livre (19h). Se não houver, avise no relatório final.
 
