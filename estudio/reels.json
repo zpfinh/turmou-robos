@@ -339,5 +339,51 @@
    "2": 0.5,
    "3": 0.5
   }
+ },
+ "d0104-1": {
+  "falas": [
+   "Travou na primeira questão da prova? Não fica brigando com ela.",
+   "Antes de começar, passa o olho na prova inteira e vê o que caiu.",
+   "Depois, resolve primeiro o que você já sabe, para garantir esses pontos.",
+   "Se empacar em uma, faz uma marquinha, segue em frente e volta depois.",
+   "E fica de olho no relógio, para uma questão não levar todo o tempo.",
+   "Antes de entregar, confere se ficou alguma resposta em branco.",
+   "No Turmou, a sua escola tem um espaço de dúvidas para perguntar antes da prova.",
+   "E você, começa pela mais fácil ou vai na ordem? Comenta aqui!"
+  ],
+  "fim": 2,
+  "vel": 1.08,
+  "pausas": {
+   "0": 0.6,
+   "1": 0.6,
+   "2": 0.6,
+   "3": 0.6,
+   "4": 0.6,
+   "5": 0.6,
+   "6": 0.6
+  }
+ },
+ "d0104-3": {
+  "falas": [
+   "Três pegadinhas: responde rápido e vê se você cai.",
+   "Numa corrida, você passa quem está em segundo. Em que lugar você fica?",
+   "Em segundo! Você só tomou o lugar de quem estava ali.",
+   "Agora: quantos meses do ano têm vinte e oito dias?",
+   "Todos os doze! Todo mês chega pelo menos até o dia vinte e oito.",
+   "Última: caderno e caneta custam onze reais, e o caderno custa dez a mais. Quanto é a caneta?",
+   "Cinquenta centavos! O caderno sai por dez e cinquenta, e juntos dão onze.",
+   "Quantas você acertou? Comenta, e desafia a turma em cuízes no Turmou."
+  ],
+  "fim": 2,
+  "vel": 1.08,
+  "pausas": {
+   "0": 0.6,
+   "1": 1.7,
+   "2": 0.6,
+   "3": 1.7,
+   "4": 0.6,
+   "5": 2,
+   "6": 0.6
+  }
  }
 }
